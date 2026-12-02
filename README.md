@@ -62,6 +62,23 @@ MathLearningSystem 是一套以國中數學「函數與坐標」為主題的互�
 - .NET
 - Git / GitHub
 
+## 開發環境
+
+- 作業系統：Windows
+- 開發工具：Visual Studio 2022
+- 程式語言：C#
+- 執行平台：.NET 10 Windows Forms
+- NuGet 套件：WinForms.DataVisualization 1.10.2
+
+## 執行方式
+
+1. Clone 或下載本專案。
+2. 使用 Visual Studio 開啟 `MathLearningSystem.slnx`。
+3. 等待 NuGet 套件還原完成。
+4. 確認已安裝 .NET 10 SDK。
+5. 建置專案（Build）。
+6. 按下 F5 執行程式。
+
 ## 系統特色
 
 1. **互動式學習**：透過操作與視覺化呈現，協助學生建立抽象數學概念。
